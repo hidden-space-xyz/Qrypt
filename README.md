@@ -17,6 +17,18 @@
   <img alt="Light and dark" src="https://img.shields.io/badge/Light_%26_Dark-0B0F14?style=for-the-badge&logo=gnometerminal&logoColor=4FD6BE" />
 </p>
 
+<p align="center">
+  <a href="https://sonarcloud.io/summary/overall?id=hidden-space-xyz_Qrypt">
+    <img alt="Security" src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fproject_badges%2Fmeasure%3Fproject%3Dhidden-space-xyz_Qrypt%26metric%3Dsecurity_rating&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=Security&style=for-the-badge&logo=sonarqubecloud&logoColor=white&color=126ED3" />
+  </a>
+  <a href="https://sonarcloud.io/summary/overall?id=hidden-space-xyz_Qrypt">
+    <img alt="Reliability" src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fproject_badges%2Fmeasure%3Fproject%3Dhidden-space-xyz_Qrypt%26metric%3Dreliability_rating&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=Reliability&style=for-the-badge&logo=sonarqubecloud&logoColor=white&color=126ED3" />
+  </a>
+  <a href="https://sonarcloud.io/summary/overall?id=hidden-space-xyz_Qrypt">
+    <img alt="Maintainability" src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fproject_badges%2Fmeasure%3Fproject%3Dhidden-space-xyz_Qrypt%26metric%3Dsqale_rating&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=Maintainability&style=for-the-badge&logo=sonarqubecloud&logoColor=white&color=126ED3" />
+  </a>
+</p>
+
 # 💻 Qrypt
 
 **Qrypt is a code-focused theme for [degoog](https://github.com/degoog-org/degoog): monospace type, an
