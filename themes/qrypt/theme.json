@@ -1,8 +1,8 @@
 {
   "name": "Qrypt",
   "author": "Hidden Space",
-  "description": "Code-focused theme for Qrypt: monospace type, editor palette and a terminal prompt.",
-  "version": "1.2.0",
+  "description": "Code-focused theme for degoog: monospace type, editor palette and a terminal prompt.",
+  "version": "1.2.1",
   "css": "style.css",
   "html": {
     "layout": "layout.html"
