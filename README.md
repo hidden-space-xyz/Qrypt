@@ -1,10 +1,10 @@
-<p align="center">
-  <img
-    width="100%"
-    alt="Qrypt"
-    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:4fd6be,50:7dd3fc,100:c4a5ff&text=Qrypt&fontColor=0b0f14&fontSize=60&fontAlign=50&fontAlignY=40&animation=fadeIn"
-  />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hidden-space-xyz/hidden-space-xyz/main/assets/dark/hero-qrypt.svg" />
+    <img src="https://raw.githubusercontent.com/hidden-space-xyz/hidden-space-xyz/main/assets/light/hero-qrypt.svg" width="100%" alt="Qrypt. A code-focused theme for degoog." />
+  </picture>
 </p>
+
 <p align="center">
   <img alt="degoog" src="https://img.shields.io/badge/degoog_1.1.1+-0B0F14?style=for-the-badge" />
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
@@ -112,10 +112,9 @@ that release.
 Qrypt is released under the [GNU General Public License v3.0](LICENSE). You are free to use, study, modify and
 redistribute it, and any derivative work must carry the same license.
 
-<p align="center">
-  <img
-    width="100%"
-    alt=""
-    src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:c4a5ff,50:7dd3fc,100:4fd6be&animation=twinkling"
-  />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hidden-space-xyz/hidden-space-xyz/main/assets/dark/tide-qrypt.svg" />
+    <img src="https://raw.githubusercontent.com/hidden-space-xyz/hidden-space-xyz/main/assets/light/tide-qrypt.svg" width="100%" alt="" />
+  </picture>
 </p>
